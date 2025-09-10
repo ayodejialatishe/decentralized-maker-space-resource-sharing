@@ -8,7 +8,12 @@
   "scripts": {
     "test": "vitest run",
     "test:report": "vitest run -- --coverage --costs",
-    "test:watch": "chokidar \"tests/**/*.ts\" \"contracts/**/*.clar\" -c \"npm run test:report\""
+    "test:watch": "chokidar \"tests/**/*.ts\" \"contracts/**/*.clar\" -c \"npm run test:report\"",
+    "lint": "clarinet check",
+    "console": "clarinet console",
+    "deploy:devnet": "clarinet deploy --devnet",
+    "deploy:testnet": "clarinet deploy --testnet",
+    "build": "npm run lint && npm test"
   },
   "author": "",
   "license": "ISC",
